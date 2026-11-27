@@ -8,20 +8,20 @@ const rob=(await get(B+"/robots.txt")).t;let dis=[],on=false;
 for(const l of rob.split(/\r?\n/)){const m=l.match(/^\s*([\w-]+)\s*:\s*(.*)$/);if(!m)continue;const k=m[1].toLowerCase(),v=m[2].trim();if(k==="user-agent")on=v==="*";else if(on&&k==="disallow"&&v)dis.push(v)}
 console.log("robots disallow:",JSON.stringify(dis));
 const ok=p=>!dis.some(d=>{const re=new RegExp("^"+d.replace(/[.+?^${}()|[\]\\]/g,"\\$&").replace(/\*/g,".*"));return re.test(p)});
-const FIX=["poulet-label-rouge-sauce-echalote-and-puree-6a5de1586b1eaecd2e30de7b","soupe-de-poulet-label-rouge-au-cumin-and-epinards-6a352e0627757fc0a260056f","wok-leger-de-poulet-and-legumes-671680e6d68888376c8ce3d1","poulet-a-lorientale-and-houmous-64fb2dac71b62ce128342498","sheet-pan-dinde-poivrons-and-sauce-mojo-verde-69e9ee83b2918f341e7b1e51","ragout-du-poulet-au-miso-68120ee95917498f8bf2ea72","poelee-de-freekeh-au-saumon-and-herbes-64fb2df432e9107c6db888df","salade-de-lentilles-saumon-fume-et-roquette-67488ee5989edba91be33550","filet-de-poulet-frites-de-legumes-and-brocoli-68c182349f91a82a63bf1aee"].map(s=>"/recipes/"+s);
-const LIST=["/recipes/recettes-faciles","/recipes/recettes-viande/boeuf","/recipes/recettes-poisson/cabillaud"];
-const want=/keftas|bulgogi|cabillaud|merlu|colin/i;const found=[];
+const FIX0=["poulet-label-rouge-sauce-echalote-and-puree-6a5de1586b1eaecd2e30de7b","soupe-de-poulet-label-rouge-au-cumin-and-epinards-6a352e0627757fc0a260056f","wok-leger-de-poulet-and-legumes-671680e6d68888376c8ce3d1","poulet-a-lorientale-and-houmous-64fb2dac71b62ce128342498","sheet-pan-dinde-poivrons-and-sauce-mojo-verde-69e9ee83b2918f341e7b1e51","ragout-du-poulet-au-miso-68120ee95917498f8bf2ea72","poelee-de-freekeh-au-saumon-and-herbes-64fb2df432e9107c6db888df","salade-de-lentilles-saumon-fume-et-roquette-67488ee5989edba91be33550","filet-de-poulet-frites-de-legumes-and-brocoli-68c182349f91a82a63bf1aee"].map(s=>"/recipes/"+s);const FIX=[];
+const LIST=["/recipes/recettes-viande/boeuf","/recipes/recettes-poisson/cabillaud","/recipes/recettes-poisson","/recipes/recettes-calorie-smart","/recipes/recettes-faciles"];
+const want=/kefta|bulgogi|cabillaud|merlu|colin|lieu|boeuf|steak|bavette|haddock|eglefin|dorade|bar-/i;const bad=/porc|lardon|chorizo|jambon|bacon|saucisse/i;const found=[];
 for(const p of LIST){if(!ok(p)){console.log("robots refuse",p);continue}const{st,t}=await get(B+p);console.log("liste",p,st);
- for(const m of t.matchAll(/href="(\/recipes\/[a-z0-9-]+-[0-9a-f]{24})"/g)){if(want.test(m[1])&&!found.includes(m[1]))found.push(m[1])}await sleep(1200)}
+ const all=[...new Set([...t.matchAll(/(?:https:\/\/www\.hellofresh\.fr)?(\/recipes\/[a-z0-9-]+-[0-9a-f]{24})/g)].map(m=>m[1]))];console.log(" liens",all.length);for(const u of all){if(want.test(u)&&!bad.test(u)&&!found.includes(u))found.push(u)}await sleep(1200)}
 console.log("candidats:",JSON.stringify(found));
 const out=[];
-for(const p of [...FIX,...found.slice(0,14)]){if(!ok(p)){console.log("robots refuse",p);continue}
+for(const p of [...FIX,...found.slice(0,22)]){if(!ok(p)){console.log("robots refuse",p);continue}
  try{const{st,t}=await get(B+p);let rec=null;
   for(const m of t.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)){try{const j=JSON.parse(m[1]);const a=[].concat(j["@graph"]||j);for(const x of a)if(x&&(x["@type"]==="Recipe"||[].concat(x["@type"]).includes("Recipe")))rec=x}catch(e){}}
   const og=(t.match(/property="og:image"\s+content="([^"]+)"/)||[])[1]||null;
   const tags=[...new Set([...t.matchAll(/(Riche en protéines|Calorie Smart|Le plein de légumes|Épicé|Rapide)/g)].map(x=>x[1]))];
   const nonInc=(t.match(/Non inclus dans la livraison([\s\S]{0,3000}?)Valeurs nutritionnelles/)||[])[1]||"";
-  out.push({p,st,og,tags,nonInc:nonInc.replace(/<[^>]+>/g," ").replace(/\s+/g," ").slice(0,600),rec});console.log("fiche",p,st,!!rec)}catch(e){console.log("erreur",p,String(e))}
+  const kc=rec&&parseFloat((rec.nutrition||{}).calories||"0");const keep=rec&&tags.includes("Riche en protéines")&&kc<=680&&!bad.test(JSON.stringify(rec.recipeIngredient||[]));console.log(" garde",keep,kc,rec&&rec.name);if(keep)out.push({p,st,og,tags,nonInc:nonInc.replace(/<[^>]+>/g," ").replace(/\s+/g," ").slice(0,600),rec});console.log("fiche",p,st,!!rec)}catch(e){console.log("erreur",p,String(e))}
  await sleep(1500)}
 const z=zlib.gzipSync(Buffer.from(JSON.stringify(out))).toString("base64");
 console.log("BEGIN_B64");for(let i=0;i<z.length;i+=4000)console.log(z.slice(i,i+4000));console.log("END_B64");
