@@ -2779,7 +2779,7 @@ body.lock .fab,body.panel-open .fab{display:none!important}
 </div>
 <div id="timers" class="timers" hidden aria-live="polite"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script>window.NS_CONFIG={"hosted": true, "sbUrl": "https://zjsawjudrdneeptxbskd.supabase.co", "sbKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inpqc2F3anVkcmRuZWVwdHhic2tkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE1NjUxMjcsImV4cCI6MjEwNzE0MTEyN30.Wn1bUy--5O78gGICTOyEGbnT6B-SdoNCG_XxBBaaUIY", "build": "20261113212303"}</script>
+<script>window.NS_CONFIG={"hosted": true, "sbUrl": "https://zjsawjudrdneeptxbskd.supabase.co", "sbKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inpqc2F3anVkcmRuZWVwdHhic2tkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE1NjUxMjcsImV4cCI6MjEwNzE0MTEyN30.Wn1bUy--5O78gGICTOyEGbnT6B-SdoNCG_XxBBaaUIY", "build": "20261127192535"}</script>
 <script>
 const AISLES={L:"Fruits & légumes",H:"Herbes fraîches",V:"Viandes & poissons",C:"Crèmerie & œufs",S:"Surgelés",F:"Féculents",B:"Conserves",E:"Épices & condiments"};
 const AISLE_ORDER=["L","H","V","C","S","F","B","E"];
@@ -10276,6 +10276,144 @@ try{for(const k in NX_CACHE)delete NX_CACHE[k]}catch(e){}
 try{if(typeof nx51Reset==="function")nx51Reset()}catch(e){}
 try{nxRefresh(RECIPES)}catch(e){}
 try{cqReady(()=>{try{for(const k in NX_CACHE)delete NX_CACHE[k];nxRefresh(RECIPES);renderAll()}catch(e){}})}catch(e){}
+
+// ================= v64 : 10 recettes HelloFresh riches en protéines et équilibrées (ingrédients repris tels quels, pour 2) =================
+Object.assign(ING,{
+ h2_choux_bxl:["Choux de Bruxelles","L","sachet"],h2_carotte:["Carotte","L","pièce"],h2_ciboulette:["Ciboulette","H","sachet"],
+ h2_fromage_ital:["Fromage râpé à l'italienne","C","sachet"],h2_poulet_lr:["Filet de poulet Label Rouge","V","pièce"],
+ h2_concentre:["Concentré de tomates","B","sachet"],h2_pois_chiches:["Pois chiches","B","paquet"],h2_cumin:["Cumin en poudre","E","sachet"],
+ h2_epices_mo:["Épices du Moyen-Orient","E","sachet"],h2_cassonade:["Cassonade","P",null],h2_gingembre:["Gingembre frais","L",null],
+ h2_portobello:["Portobello","L","pièce"],h2_brocoli:["Brocoli","L","pièce"],h2_huile_sesame:["Huile de sésame","E",null],
+ h2_sauce_umami:["Sauce umami à l'huître","E","g"],h2_tomate:["Tomate","L","pièce"],h2_amandes:["Amandes grillées non salées","P","sachet"],
+ h2_houmous:["Houmous","C","pot"],h2_bouillon_leg:["Bouillon cube légumes","E","pièce"],h2_poivron:["Poivron","L","pièce"],
+ h2_des_dinde:["Dés de filet de dinde","V","paquet"],h2_piment:["Piment","L","pièce"],h2_coriandre:["Coriandre","H","sachet"],
+ h2_sucre:["Sucre","P",null],h2_freekeh:["Freekeh","F","g"],h2_paprika:["Paprika fumé en poudre","E","sachet"],
+ h2_saumon:["Filet de saumon","V","pièce"],h2_graines_courge:["Graines de courge","P","sachet"],h2_saumon_fume:["Saumon fumé à froid","V","g"],
+ h2_sesame:["Graines de sésame","P","g"],h2_sauce_soja:["Sauce soja","E","ml"],h2_riz:["Riz","F","g"],
+ h2_oignon_nouveau:["Oignon nouveau (cébette)","L","botte"],h2_citronnelle:["Citronnelle moulue","E","sachet"],
+ h2_cabillaud:["Filet de cabillaud sans peau","V","pièce"],h2_vinaigre_riz:["Vinaigre balsamique blanc ou de riz","E",null],
+ h2_chair_tomates:["Chair de tomates","B","paquet"],h2_piri:["Piri-piri","E","sachet"],h2_lieu:["Filet de lieu noir","V","pièce"],
+ h2_persil_g:["Persil","H","g"],h2_linguine:["Linguine","F","g"],h2_laurier:["Feuille de laurier","E","pièce"],
+ h2_bavette:["Bavette de bœuf","V","pièce"],h2_parmigiano:["Parmigiano Reggiano AOP râpé","C","g"],h2_bouillon_boeuf:["Bouillon de bœuf","E","ml"],
+ h2_vinaigre_blanc:["Vinaigre de vin blanc","E",null]});
+try{Object.assign(USER_KW,{h2_choux_bxl:["choux de bruxelles"],h2_carotte:["carotte"],h2_ciboulette:["ciboulette"],h2_fromage_ital:["fromage rape","parmesan"],
+ h2_poulet_lr:["poulet"],h2_pois_chiches:["pois chiches"],h2_cumin:["cumin"],h2_portobello:["champignon","portobello"],h2_brocoli:["brocoli"],
+ h2_tomate:["tomate"],h2_amandes:["amande"],h2_houmous:["houmous","hummus"],h2_poivron:["poivron"],h2_des_dinde:["dinde"],h2_coriandre:["coriandre"],
+ h2_freekeh:["freekeh"],h2_paprika:["paprika"],h2_saumon:["saumon"],h2_saumon_fume:["saumon fume"],h2_sauce_soja:["sauce soja"],h2_riz:["riz"],
+ h2_cabillaud:["cabillaud"],h2_chair_tomates:["chair de tomate","tomates concassees","pulpe"],h2_lieu:["lieu","colin"],h2_linguine:["linguine","pates"],
+ h2_bavette:["bavette","boeuf"],h2_parmigiano:["parmesan","parmigiano"]})}catch(e){}
+try{Object.assign(VIZ_ALIAS,{h2_poulet_lr:"poulet",h2_carotte:"carotte",h2_brocoli:"brocoli",h2_tomate:"tomate",h2_poivron:"poivron",h2_des_dinde:"poulet",
+ h2_saumon:"saumon",h2_saumon_fume:"saumon",h2_riz:"riz",h2_cabillaud:"cabillaud",h2_lieu:"cabillaud",h2_linguine:"pates",h2_bavette:"boeuf_emince",
+ h2_coriandre:"coriandre",h2_ciboulette:"persil",h2_persil_g:"persil",h2_pois_chiches:"pois_chiches",h2_chair_tomates:"tomates_concassees"})}catch(e){}
+try{Object.assign(APPROX_G,{h2_choux_bxl:250,h2_fromage_ital:40,h2_poulet_lr:150,h2_concentre:40,h2_pois_chiches:400,h2_portobello:80,h2_amandes:20,
+ h2_houmous:80,h2_des_dinde:260,h2_coriandre:10,h2_saumon:125,h2_graines_courge:20,h2_cabillaud:120,h2_chair_tomates:390,h2_lieu:120,h2_bavette:125,h2_ciboulette:10})}catch(e){}
+try{const f0=eqIsHF;eqIsHF=function(id){return /^h2_/.test(id)||f0.apply(this,arguments)}}catch(e){}
+const HFI64=(f)=>"https://img.hellofresh.com/f_auto,fl_lossy,q_auto,w_900/hellofresh_s3/image/"+f;
+const OIL_TIP64="Huile de tournesol dans la recette d'origine : tu peux la remplacer par ton huile d'olive.";
+const V64_RECIPES=[
+{id:"h2_poulet_echalote_puree",n:"Poulet Label Rouge sauce échalote, purée & choux de Bruxelles au citron",p:"poulet",s:"pdt",t:40,base:2,u:"https://www.hellofresh.fr/recipes/poulet-label-rouge-sauce-echalote-and-puree-6a5de1586b1eaecd2e30de7b",
+ img:"HF_Y26_R220_W10_FR_RFR46431-5_Main_edit_high-9953cc06.jpg",nut:[585,50.8,17,54.8,14.6],
+ i:[["h2_choux_bxl",1],["hf_pdt",250],["h2_carotte",2],["hf_echalote",1],["hf_gousse_ail",1],["h2_ciboulette",0.5],["hf_citron",0.5],["h2_fromage_ital",1],["hf_origan",0.667],["h2_poulet_lr",2],["huile","2 cc"],["hf_beurre","15 g"],["moutarde","1 cc"],["miel","1 cc"],["sel","selon le goût"]],
+ st:["Préchauffe le four à 220°C (200°C chaleur tournante) et porte une casserole d'eau salée à ébullition. Coupe les choux de Bruxelles en deux (en quatre pour les gros) et précuis-les 8-10 min, jusqu'à ce qu'ils commencent à s'attendrir. Égoutte-les.",
+  "Épluche les pommes de terre et les carottes, coupe-les en dés de 1,5 cm. Mets-les dans une casserole, couvre d'eau à hauteur, sale bien et fais cuire 15-17 min après ébullition, jusqu'à ce qu'un couteau s'enfonce facilement. Garde un peu d'eau de cuisson, égoutte et réserve à couvert.",
+  "Cisèle séparément l'échalote, l'ail et la ciboulette. Prélève le zeste du citron et coupe-le en quartiers. Dans un bol, mélange un mince filet d'huile d'olive, le fromage râpé, une pincée de zeste, la moitié de l'ail, ½ cc d'origan par personne et du poivre ; sale légèrement. Enrobe les choux de ce mélange, étale-les sur une plaque avec papier cuisson et enfourne 8-10 min en remuant à mi-cuisson (surveille que le fromage ne brûle pas).",
+  "Pendant ce temps, chauffe un mince filet d'huile d'olive dans une poêle à feu moyen-vif. Fais cuire le poulet avec une pincée d'origan 4-5 min de chaque côté, jusqu'à ce qu'il soit cuit à cœur (un peu plus si les filets sont épais). Sale, poivre et garde au chaud sous une feuille d'aluminium.",
+  "Baisse le feu sur moyen et fais fondre le beurre dans la même poêle. Fais revenir l'échalote et le reste de l'ail 2-3 min, puis ajoute la moutarde, le miel, quelques gouttes de citron et 1 cs d'eau par personne. Sale, poivre et laisse réduire 2-3 min. Écrase les pommes de terre et les carottes au presse-purée avec un peu d'eau de cuisson (ou un filet de lait), sale et poivre.",
+  "Sers le poulet nappé de sauce miel-moutarde et parsemé de ciboulette, avec la purée et les choux de Bruxelles rôtis à côté."],
+ tip:"Recette HelloFresh « Riche en protéines » et « Calorie Smart » : 51 g de protéines par portion."},
+{id:"h2_soupe_poulet_cumin",n:"Soupe de poulet Label Rouge au cumin, épinards, pois chiches & fromage frais",p:"poulet",s:"legumineuses",t:30,base:2,u:"https://www.hellofresh.fr/recipes/soupe-de-poulet-label-rouge-au-cumin-and-epinards-6a352e0627757fc0a260056f",
+ img:"HF_Y24_R217_W51_FR_RFR29804015-10_Mainhigh-73fe4443.jpg",nut:[598,54.3,25.8,30.3,13.4],
+ i:[["hf_gousse_ail",2],["hf_epinards",1],["h2_carotte",1],["h2_concentre",0.667],["h2_pois_chiches",0.667],["h2_cumin",0.5],["h2_epices_mo",0.5],["h2_poulet_lr",2],["hf_fromage_grec",1],["huile","2 cs"],["h2_cassonade","1 cc"],["hf_bouillon_volaille",0.5],["sel","selon le goût"]],
+ st:["Cisèle finement l'ail. Lave les épinards et déchire-les grossièrement. Épluche la carotte, coupe-la en deux dans l'épaisseur puis en fines demi-lunes de 5 mm.",
+  "Chauffe un filet d'huile d'olive à feu moyen-vif dans une grande casserole. Ajoute l'ail, la cassonade et, par personne : ⅓ sachet de concentré de tomates, ⅓ des pois chiches avec leur eau, ¼ sachet de cumin et ¼ sachet d'épices du Moyen-Orient (ça pique, dose selon ton goût). Remue 1 min, puis écrase grossièrement une partie des pois chiches à la fourchette.",
+  "Ajoute le poulet entier, la carotte, ¼ cube de bouillon de volaille émietté et 300 ml d'eau chaude par personne. Sale légèrement, poivre, porte à frémissement et laisse cuire 12-16 min à feu moyen, jusqu'à ce que le poulet soit cuit à cœur.",
+  "Sors le poulet et effiloche-le avec deux fourchettes pendant que la soupe continue de mijoter. Remets-le dans la casserole et laisse cuire encore 1-2 min à feu moyen-vif, jusqu'à ce que la soupe épaississe un peu.",
+  "Incorpore les épinards et remue 1-2 min pour qu'ils tombent. Rectifie l'assaisonnement.",
+  "Sers dans des grands bols et émiette le fromage à la grecque par-dessus."],
+ tip:"Recette HelloFresh « Riche en protéines » et « Calorie Smart » : 54 g de protéines par portion. Se garde très bien en boîte pour le batch cooking."},
+{id:"h2_wok_poulet_umami",n:"Wok de poulet, légumes sautés & sauce umami, brocoli, œuf & sésame",p:"poulet",s:"",t:40,base:2,u:"https://www.hellofresh.fr/recipes/wok-leger-de-poulet-and-legumes-671680e6d68888376c8ce3d1",
+ img:"HF_Y24_R224_W45_FR_RFR16570-2_classic_Main_high-72b4cf92.jpg",nut:[528,42.8,27.3,24.9,11.5],
+ i:[["hf_gousse_ail",1],["h2_gingembre","1 cm"],["h2_portobello",2],["h2_brocoli",1],["h2_carotte",1.5],["hf_oignon",1],["hf_filet_poulet",2],["h2_huile_sesame","1 sachet"],["h2_sauce_umami",40],["et_huile_tournesol","2 cs"],["oeufs",2],["sel","selon le goût"]],
+ st:["Porte une casserole d'eau salée à ébullition. Râpe (ou cisèle) l'ail et le gingembre. Nettoie les champignons avec un essuie-tout humide et coupe-les en fines tranches.",
+  "Coupe le brocoli en fleurettes de 2 cm et la tige en morceaux. Épluche la carotte et l'oignon et coupe-les séparément en fines demi-lunes. Coupe le poulet en petits dés.",
+  "Fais cuire le brocoli 3-5 min dans l'eau bouillante, jusqu'à ce qu'il soit al dente, puis égoutte-le.",
+  "Chauffe un bon filet d'huile dans un wok ou une sauteuse à feu vif. Fais sauter l'oignon et la carotte 2-3 min, ajoute le poulet et fais-le dorer 2-3 min, puis ajoute les champignons et poursuis 2-3 min.",
+  "Ajoute le gingembre, l'ail, l'huile de sésame, 20 g de sauce umami par personne et le brocoli. Fais sauter encore 1-2 min, jusqu'à ce que le poulet soit cuit à cœur, puis réserve hors du wok. Remets un filet d'huile dans le wok et fais cuire 1 œuf au plat par personne 2-3 min.",
+  "Répartis le wok dans les assiettes et pose un œuf sur chacune."],
+ tip:"Recette HelloFresh « Riche en protéines », moins de 40 g de glucides. "+OIL_TIP64},
+{id:"h2_poulet_orientale_boulgour",n:"Poulet à l'orientale, boulgour & houmous, tomates citronnées & amandes",p:"poulet",s:"boulgour",t:25,base:2,u:"https://www.hellofresh.fr/recipes/poulet-a-lorientale-and-houmous-64fb2dac71b62ce128342498",
+ img:"HF_Y24_R229_W34_FR_QFR29804002-4_MAIN_R_high-7288859b.jpg",nut:[644,38.1,28.6,46.6,14.9],
+ i:[["boulgour",75],["hf_oignon",1],["h2_carotte",1],["hf_citron",0.5],["h2_tomate",2],["hf_filet_poulet",2],["h2_epices_mo",0.667],["h2_amandes",1],["hf_salade_sachet",1],["h2_houmous",1],["h2_bouillon_leg",0.25],["huile","1 cs"],["sel","selon le goût"]],
+ st:["Porte une casserole d'eau salée à ébullition et fais-y cuire le boulgour avec le bouillon 12-15 min. Égoutte-le et égraine-le à la fourchette. Pendant ce temps, coupe l'oignon en fines demi-lunes, épluche la carotte et taille-la en rubans à l'éplucheur (ou râpe-la). Prélève le zeste du citron, puis coupe le citron et les tomates en quartiers.",
+  "Coupe le poulet en fines lanières. Dans une poêle chaude à feu moyen-vif, fais revenir l'oignon et le poulet avec 1 cc d'épices du Moyen-Orient par personne (ça pique, dose selon ton goût), du sel et du poivre, 3-4 min de chaque côté, jusqu'à ce que le poulet ne soit plus rosé à cœur.",
+  "Pendant la cuisson, prépare la vinaigrette dans un saladier : le zeste de citron, un filet d'huile d'olive et, par personne, le jus d'¼ de citron et ½ cc d'épices du Moyen-Orient. Sale et poivre. Concasse grossièrement les amandes.",
+  "Juste avant de servir, ajoute au saladier le boulgour, la salade, les tomates et la carotte, et mélange délicatement. Sers la salade parsemée d'amandes, le poulet à côté et le houmous dans un petit bol."],
+ tip:"Recette HelloFresh « Riche en protéines » et « Calorie Smart », prête en 25 min."},
+{id:"h2_dinde_mojo_verde",n:"Dinde & poivrons sauce mojo verde, pommes de terre au thym",p:"dinde",s:"pdt",t:40,base:2,u:"https://www.hellofresh.fr/recipes/sheet-pan-dinde-poivrons-and-sauce-mojo-verde-69e9ee83b2918f341e7b1e51",
+ img:"HF_Y26_R220_W29_FR_RFR57506-3main_high-1b7cd9f9.jpg",nut:[573,34.9,18.7,64.5,10.1],
+ i:[["hf_oignon",1],["h2_poivron",1],["hf_pdt",500],["hf_gousse_ail",1],["h2_cumin",0.667],["hf_thym",0.5],["h2_des_dinde",1],["h2_tomate",2],["h2_piment",0.333],["h2_coriandre",1],["hf_yaourt_grec",1],["huile","2 cs"],["h2_sucre","1 cc"],["hf_vinaigre","3 cc"],["sel","selon le goût"]],
+ st:["Préchauffe le four à 220°C (200°C chaleur tournante). Coupe la moitié de l'oignon en fines demi-lunes et le reste en dés de 1 cm. Épépine le poivron et coupe-le en dés de 1 cm. Lave (ou épluche) les pommes de terre et coupe-les en dés de 1 cm. Cisèle l'ail.",
+  "Étale les pommes de terre, le poivron et les dés d'oignon sur une plaque avec papier cuisson. Ajoute, par personne, 1 cc de cumin et ¼ sachet de thym, un filet d'huile d'olive, du sel et du poivre, puis mélange.",
+  "Enfourne 25 min en haut du four. Ajoute ensuite les dés de dinde et la moitié de l'ail, mélange et prolonge de 15 min, jusqu'à ce que les légumes soient dorés et la dinde cuite à cœur.",
+  "Pendant ce temps, mets les demi-lunes d'oignon dans un bol avec une pincée de sel et de sucre et 1 cc de vinaigre de cidre par personne ; mélange et laisse mariner en remuant de temps en temps. Coupe la tomate en petits dés, épépine et cisèle le piment (ça pique, dose selon ton goût) et ajoute-les aux oignons.",
+  "Dans un récipient haut, mets les ¾ de la coriandre (tiges comprises), le yaourt à la grecque, le reste de l'ail (il sera cru, dose selon ton goût) et, par personne, ½ cc de vinaigre de cidre et 1 cc de cumin. Sale, poivre et mixe au mixeur plongeant avec un bon filet d'huile d'olive jusqu'à obtenir une sauce lisse (un peu d'eau si elle est trop épaisse).",
+  "Cisèle le reste de coriandre. Sers les légumes et la dinde arrosés de mojo verde, avec la salsa de tomates et la coriandre par-dessus."],
+ tip:"Recette HelloFresh « Riche en protéines » et « Calorie Smart », tout cuit sur une seule plaque."},
+{id:"h2_freekeh_saumon",n:"Poêlée de freekeh, saumon & herbes, légumes au paprika & sauce citronnée",p:"poisson",s:"boulgour",t:35,base:2,u:"https://www.hellofresh.fr/recipes/poelee-de-freekeh-au-saumon-and-herbes-64fb2df432e9107c6db888df",
+ img:"HF_Y24_R227_W39_FR_RFR20161907-3_Main_high-8283c221.jpg",nut:[579,31.5,19.5,64.1,12.5],
+ i:[["h2_freekeh",150],["h2_carotte",1],["h2_poivron",1],["hf_oignon",1],["h2_paprika",0.5],["hf_citron",0.5],["hf_yaourt_grec",1],["h2_saumon",2],["hf_origan",0.667],["hf_persil",0.5],["h2_bouillon_leg",0.5],["huile","selon le goût"],["sel","selon le goût"]],
+ st:["Préchauffe le four à 210°C et rince le freekeh. Porte à ébullition une grande casserole d'eau salée, émiette-y ¼ cube de bouillon par personne et fais cuire le freekeh 17-20 min. Égoutte et garde-le dans la casserole sans couvercle.",
+  "Pendant ce temps, coupe la carotte et le poivron en morceaux d'environ 1 cm et l'oignon en fines demi-lunes. Sur une plaque avec papier cuisson, mélange-les avec ¼ sachet de paprika fumé par personne, du sel, du poivre (et un filet d'huile d'olive si tu veux), puis enfourne 20-25 min.",
+  "Coupe le citron en quartiers. Dans un petit bol, mélange le yaourt avec quelques gouttes de citron, sale et poivre.",
+  "Effeuille le persil. Sèche le saumon avec un essuie-tout, sale et poivre. 8 min avant la fin de cuisson des légumes, pose les filets sur la plaque à côté et remets au four.",
+  "Mélange les légumes cuits au freekeh avec ⅓ sachet d'origan par personne, un filet d'huile d'olive et le persil (garde-en un peu). Sale, poivre et ajoute quelques gouttes de citron.",
+  "Sers le freekeh et le saumon avec le yaourt citronné, le reste de persil et des quartiers de citron."],
+ tip:"Recette HelloFresh « Riche en protéines » et « Calorie Smart ». Le freekeh est un blé vert récolté jeune et fumé : tu peux le remplacer par du boulgour si tu n'en trouves pas."},
+{id:"h2_norvegienne_lentilles",n:"La Norvégienne : lentilles, saumon fumé, œuf mollet & citron",p:"poisson",s:"legumineuses",t:35,base:2,u:"https://www.hellofresh.fr/recipes/salade-de-lentilles-saumon-fume-et-roquette-67488ee5989edba91be33550",
+ img:"HF_Y25_R226_W11_FR_RFR20162036-7_edit_egg_Main__3remove_tomatoes_edit_high-5cffb1d9.jpg",nut:[581,38.2,26.3,45.8,14.2],
+ i:[["h2_carotte",1],["lentilles",120],["h2_graines_courge",1],["h2_saumon_fume",100],["hf_citron",0.5],["h2_ciboulette",0.5],["hf_fromage_grec",1],["hf_salade_sachet",1],["oeufs",1],["moutarde","½ cc"],["hf_balsamique","1 cs"],["huile","1 cs"],["sel","selon le goût"]],
+ st:["Porte une casserole d'eau salée à ébullition. Épluche la carotte et coupe-la en petits dés. Fais cuire les lentilles et l'œuf ensemble 6 min, puis sors l'œuf à l'écumoire et plonge-le dans un bol d'eau froide.",
+  "Ajoute la carotte aux lentilles et poursuis la cuisson 12-18 min, jusqu'à ce que les lentilles soient juste al dente. Égoutte, rince à l'eau froide, égoutte bien à nouveau, puis sale et poivre.",
+  "Pendant ce temps, fais griller les graines de courge à sec dans une petite poêle à feu moyen-vif jusqu'à ce qu'elles commencent à sauter, puis réserve-les.",
+  "Coupe le saumon fumé en dés ou en lanières, le citron en quartiers et cisèle la ciboulette. Émiette le fromage à la grecque. Écale l'œuf refroidi.",
+  "Dans un saladier, mélange la moutarde, le vinaigre balsamique, un filet d'huile d'olive et le jus d'¼ de citron par personne. Ajoute les lentilles, la ciboulette, la salade et les ⅔ du saumon et des graines de courge. Sale, poivre et mélange délicatement.",
+  "Sers dans des bols, garnis du reste de saumon, de graines de courge et du fromage à la grecque, et pose une moitié d'œuf mollet par personne."],
+ tip:"Recette HelloFresh « Riche en protéines » et « Calorie Smart ». Se mange aussi froide : pratique en boîte pour le midi. Vinaigre balsamique dans la recette : ton vinaigre de cidre convient aussi."},
+{id:"h2_cabillaud_soja_cebette",n:"Cabillaud poêlé & sauce soja-cébette, salade d'épinards au sésame & riz",p:"poisson",s:"riz",t:45,base:2,u:"https://www.hellofresh.fr/recipes/cabillaud-poele-and-sauce-soja-cebette-642aea012915d5bacd650860",
+ img:"HF_Y23_R290_W48_FR_PFR15701-1_Main_high-4a71fe1a.jpg",nut:[662,35.9,21.1,79.4,8],
+ i:[["hf_epinards",1],["h2_sesame",10],["h2_sauce_soja",40],["h2_riz",150],["h2_oignon_nouveau",0.5],["hf_citron",1],["h2_piment",0.5],["hf_gousse_ail",1],["h2_citronnelle",0.5],["h2_huile_sesame","10 ml"],["h2_cabillaud",2],["h2_sucre","2 cc"],["h2_vinaigre_riz","1 cs"],["hf_farine","2 cs"],["et_huile_tournesol","1 cs"],["hf_beurre","2 cc"],["sel","selon le goût"]],
+ st:["Porte une casserole d'eau à ébullition et plonge-y les épinards 1 min. Sors-les à l'écumoire (garde l'eau), rince-les à l'eau froide, presse-les et coupe-les en lanières de 2 cm. Dans un grand bol, mélange les graines de sésame, la moitié de la sauce soja et, par personne, 1 cc de sucre et ½ cs de vinaigre ; ajoute les épinards, mélange et réserve.",
+  "Refais bouillir l'eau et fais cuire le riz 10-12 min. Égoutte, sale, poivre et garde au chaud à couvert.",
+  "Pendant ce temps, coupe la cébette en tronçons de 5 cm puis en très fines lanières. Épépine le piment et émince-le (ça pique, dose selon ton goût). Prélève le zeste du citron et coupe-le en quartiers, râpe l'ail. Dans un petit bol, mélange le reste de sauce soja, le piment, l'huile de sésame, une pointe d'ail râpé et, par personne, le jus d'¼ de citron et ½ cc de citronnelle.",
+  "Étale 1-2 cs de farine par personne dans une assiette avec sel, poivre et le reste de citronnelle. Sèche le cabillaud, farine-le et secoue l'excédent. Chauffe un filet d'huile et une petite noix de beurre dans une poêle à feu moyen-vif et fais cuire le poisson 3-4 min d'un côté puis 1-2 min de l'autre. Réserve-le sur un essuie-tout.",
+  "Verse la sauce du petit bol dans la poêle pour décoller les sucs, ajoute la cébette et laisse 1 min sur le feu.",
+  "Sers le riz et la salade d'épinards, pose un filet de cabillaud sur le riz, nappe de sauce et parsème de zeste de citron, avec un quartier de citron."],
+ tip:"Recette HelloFresh « Riche en protéines » et « Calorie Smart ». "+OIL_TIP64},
+{id:"h2_lieu_piperade",n:"Lieu noir poêlé & piperade relevée, riz & persil",p:"poisson",s:"riz",t:35,base:2,u:"https://www.hellofresh.fr/recipes/cabillaud-and-piperade-64fb2cc771b62ce128341e5f",
+ img:"HF_Y24_R221_W33_FR_RFR15975-2_Main_high-ca861179.jpg",nut:[586,30.4,11.8,89.4,11.3],
+ i:[["hf_gousse_ail",1],["hf_oignon",2],["h2_poivron",2],["hf_persil",0.5],["h2_riz",150],["h2_chair_tomates",1],["h2_piri",0.5],["h2_lieu",2],["huile","2 cc"],["h2_cassonade","1 cc"],["hf_farine","2 cs"],["hf_beurre","2 cc"],["sel","selon le goût"]],
+ st:["Cisèle l'ail, coupe l'oignon en fines demi-lunes et les poivrons en lanières de 5 mm. Effeuille et cisèle le persil. Chauffe un filet d'huile d'olive dans une grande sauteuse à feu moyen-vif et fais revenir l'oignon et les poivrons 3-4 min ; sale et poivre. Mets une casserole d'eau salée à chauffer pour le riz.",
+  "Ajoute dans la sauteuse la chair de tomates, l'ail et, par personne, ½ cc de cassonade et ¼ sachet de piri-piri (ça pique, dose selon ton goût). Porte à ébullition, couvre et laisse mijoter 18-20 min à feu moyen, jusqu'à ce que les légumes soient fondants. Rectifie l'assaisonnement.",
+  "Pendant ce temps, fais cuire le riz 12-14 min, égoutte-le et mélange-le avec un filet d'huile d'olive ; garde au chaud. Sèche le lieu, sale, poivre et enrobe chaque filet d'1 cs de farine.",
+  "5 min avant la fin de la piperade, fais chauffer une noix de beurre dans une poêle à feu vif (sans le laisser brûler) et fais dorer le poisson 1-2 min de chaque côté : il est cuit quand sa chair devient opaque et se détache facilement. Sers le riz, la piperade et le lieu par-dessus, parsemé de persil."],
+ tip:"Recette HelloFresh « Riche en protéines » et « Calorie Smart », la plus légère en matières grasses de la sélection (12 g par portion)."},
+{id:"h2_bavette_bercy_linguine",n:"Pavé de bœuf sauce Bercy, linguine, carottes & persil",p:"boeuf",s:"pates",t:35,base:2,u:"https://www.hellofresh.fr/recipes/pave-de-boeuf-sauce-bercy-and-linguine-6149e9feddb1012b034b1886",
+ img:"HF210215_R209_W13_FR_RFR20161868-1_MB_main_low-8600cecb.jpg",nut:[630,34.1,24,66,7],
+ i:[["hf_gousse_ail",3],["hf_echalote",0.667],["hf_oignon",1],["h2_carotte",1],["h2_persil_g",10],["h2_linguine",145],["h2_laurier",1],["h2_bavette",2],["h2_parmigiano",25],["h2_bouillon_boeuf",180],["huile","1.5 cs"],["h2_vinaigre_blanc","3 cs"],["hf_beurre","10 g"],["sel","selon le goût"]],
+ st:["Sors la viande du réfrigérateur et prépare le bouillon avec de l'eau chaude. Porte une casserole d'eau salée à ébullition pour les pâtes. Cisèle l'ail et l'oignon, émince l'échalote, épluche la carotte et coupe-la en dés de 0,5 cm. Effeuille et cisèle le persil.",
+  "Fais cuire les linguine avec la feuille de laurier 12-14 min. Égoutte, retire le laurier, ajoute un filet d'huile d'olive et garde à couvert.",
+  "Dans une sauteuse, chauffe un filet d'huile d'olive à feu moyen-vif et fais revenir l'oignon, la carotte et l'ail 3-5 min. Verse 40 ml de bouillon par personne, poivre, couvre et laisse mijoter 6-8 min à feu moyen en remuant. Garde le reste du bouillon pour la sauce.",
+  "Sèche la viande, sale et poivre les deux faces. Dans une poêle bien chaude avec un filet d'huile d'olive, saisis la bavette 1-2 min de chaque côté (un peu plus si tu l'aimes bien cuite), puis garde-la au chaud sous une feuille d'aluminium.",
+  "Dans la même poêle à feu moyen, fais fondre l'échalote 3-5 min dans les sucs. Verse, par personne, 1,5 cs de vinaigre de vin blanc et 50 ml de bouillon, porte à ébullition et laisse réduire de moitié (1-3 min). Hors du feu, incorpore le beurre en petits morceaux en fouettant, sale, poivre et ajoute ⅔ du persil.",
+  "Tranche la bavette dans le sens contraire des fibres. Sers les linguine garnies des carottes et du parmesan, la viande à côté nappée de sauce Bercy, et parsème du reste de persil."],
+ tip:"Recette HelloFresh « Riche en protéines » et « Calorie Smart ». Vinaigre de vin blanc dans la sauce : le vinaigre de cidre marche aussi."}
+];
+V64_RECIPES.forEach(r=>{const m=r.nut;r.k=m[0];r.pr=Math.round(m[1]);r.nut={k:m[0],p:m[1],f:m[2],c:m[3],fi:m[4],est:false};
+ const f=r.img;r.img=HFI64(f);r.img2="https://img.hellofresh.com/hellofresh_s3/image/"+f;
+ try{SRC_NUT[r.id]={k:r.nut.k,p:r.nut.p,f:r.nut.f,c:r.nut.c,fi:r.nut.fi}}catch(e){}
+ if(RMAP[r.id])return;RECIPES.push(r);RMAP[r.id]=r;VISIBLE.unshift(r)});
+try{for(const k in NX_CACHE)delete NX_CACHE[k]}catch(e){}
+try{nxRefresh(RECIPES)}catch(e){}
 
 try{setTab(ui.tab);renderAll()}catch(e){try{sbDiag("affichage au démarrage",e)}catch(x){}}try{initDb()}catch(e){}sbStart();
 
